@@ -1,0 +1,221 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(160deg, #0C141B, #11212D, #20313E);
+  color: #CDD0CF;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* ===== MAIN CONTAINER ===== */
+#weather-container {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 25px;
+  box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+  padding: 30px;
+  width: 380px;
+  max-width: 95vw;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#weather-container:hover {
+  box-shadow: 0 0 30px rgba(74, 90, 104, 0.6);
+}
+
+/* ===== HEADER ===== */
+h2 {
+  font-size: 1.8rem;
+  color: #CDD0CF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 25px;
+}
+
+.material-icons {
+  vertical-align: middle;
+  color: #8A9AA9;
+}
+
+/* ===== SEARCH BOX ===== */
+.search-box {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+  flex-wrap: wrap;
+}
+
+.search-box input {
+  padding: 12px;
+  flex: 1;
+  min-width: 60%;
+  border: none;
+  border-radius: 8px 0 0 8px;
+  background: #B8BAB8;
+  color: #11212D;
+  font-size: 1rem;
+  outline: none;
+}
+
+.search-box button {
+  background: #4A5A68;
+  border: none;
+  padding: 12px;
+  border-radius: 0 8px 8px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-box button:hover {
+  background: #8A9AA9;
+}
+
+.search-box button .material-icons {
+  color: #0C141B;
+}
+
+/* ===== WEATHER SECTION ===== */
+.weather-main {
+  margin-bottom: 25px;
+}
+
+#weather-icon {
+  width: 90px;
+  margin-bottom: 10px;
+}
+
+#temp-div {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: #CDD0CF;
+}
+
+#weather-info {
+  font-size: 1.1rem;
+  color: #B8BAB8;
+}
+
+/* ===== HOURLY FORECAST ===== */
+h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #CDD0CF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+}
+
+#hourly-forecast {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.hour-card {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  padding: 10px;
+  width: 30%;
+  min-width: 100px;
+  text-align: center;
+  color: #CDD0CF;
+  transition: all 0.3s ease;
+}
+
+.hour-card:hover {
+  transform: translateY(-5px);
+  background: #4A5A68;
+  color: #FFFFFF;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+
+/* Tablets */
+@media (max-width: 900px) {
+  #weather-container {
+    width: 80%;
+    padding: 25px;
+  }
+
+  h2 {
+    font-size: 1.6rem;
+  }
+
+  #temp-div {
+    font-size: 2.2rem;
+  }
+
+  .hour-card {
+    width: 45%;
+  }
+}
+
+/* Phones */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  #weather-container {
+    width: 100%;
+    border-radius: 20px;
+    padding: 20px;
+  }
+
+  h2 {
+    font-size: 1.4rem;
+  }
+
+  .search-box {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box input {
+    border-radius: 8px;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .search-box button {
+    border-radius: 8px;
+    width: 100%;
+  }
+
+  #temp-div {
+    font-size: 2rem;
+  }
+
+  .hour-card {
+    width: 45%;
+    font-size: 0.9rem;
+  }
+}
+
+/* Very small phones (like 320px) */
+@media (max-width: 400px) {
+  h2 {
+    font-size: 1.2rem;
+  }
+
+  #temp-div {
+    font-size: 1.8rem;
+  }
+
+  .hour-card {
+    width: 100%;
+  }
+}
